@@ -33,6 +33,10 @@ html {
     font-style: italic;
 }
 
+.text__underline {
+    text-decoration: underline;
+}
+
 ul a:hover {
     font-style: italic;
     transition: font-style 350ms ease-in-out;
@@ -72,11 +76,20 @@ nav ul {
     /* border: solid 1px purple */
 }
 
+section {
+    width: 70%;
+    padding: 25px;
+    background-color: #19181b;
+    border: solid #151518;
+    border-width: 3px 5px 5px 3px;
+    border-radius: 20px;
+}
 
 
 
 .video-ads {
     height: 90dvh;
+    
     /* width: 80%; */
 
     /* border: solid red ; */
@@ -86,4 +99,20 @@ nav ul {
 
 .video-ads video {
     height: 100%;
+}
+
+
+footer {
+    margin: 15px;
+    width: 80%;
+    padding: 30px;
+    gap: 30px;
+    background-color: #19181b;
+    border: solid #151518;
+    border-width: 3px 5px 5px 3px;
+    border-radius: 20px;
+
+    justify-content: center;
+    align-items: center;
+    font-size: 20px;
 }
