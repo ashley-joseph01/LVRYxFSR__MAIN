@@ -89,7 +89,7 @@ section {
 
 
 .video-ads {
-    height: 90dvh;
+    height: 80dvh;
     display: flex;
     align-items: center;
     justify-content: center;
@@ -107,7 +107,8 @@ section {
 
 
 .card__container {
-
+    align-items: center;
+    justify-content: center;
 }
 
 .card {
@@ -123,10 +124,13 @@ section {
 
 .endurance__main {
     gap: 50px;
+    justify-content: center;
+    align-items: center;
 }
 
 section img {
-    width: 400px;
+    width: 200px;
+    align-items: center;
 }
 
 section h3 {
@@ -167,3 +171,4 @@ section p, section h3 {
 .center {
     text-align: center;
 }
+
