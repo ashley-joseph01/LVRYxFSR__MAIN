@@ -89,7 +89,7 @@ section {
 
 
 .video-ads {
-    height: 80dvh;
+    height: 70dvh;
     display: flex;
     align-items: center;
     justify-content: center;
@@ -123,9 +123,11 @@ section {
 
 
 .endurance__main {
-    gap: 50px;
+    padding: 15px;
+    gap: 20px;
     justify-content: center;
     align-items: center;
+    width: 90dvh;
 }
 
 section img {
